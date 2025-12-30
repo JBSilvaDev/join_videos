@@ -5,21 +5,19 @@ Este projeto combina múltiplos vídeos em um único arquivo de vídeo. Ele util
 
 ## Estrutura do Projeto
 - `main.py`: Script principal para combinar vídeos.
-- `rasc/`: Contém rascunhos e arquivos auxiliares.
 - `videos/`:
   - `split_videos/`: Pasta para vídeos de entrada.
   - `join_video/`: Pasta para o vídeo final gerado.
 - `requirements.txt`: Lista de dependências do projeto.
-- `venv/`: Ambiente virtual Python.
 
 ## Pré-requisitos
-- Python 3.8 ou superior.
+- Python 3.10 ou superior.
 - Ambiente virtual configurado.
 
 ## Instalação
 1. Clone este repositório:
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone https://github.com/JBSilvaDev/join_videos.git
    ```
 2. Navegue até o diretório do projeto:
    ```bash
@@ -45,6 +43,8 @@ Este projeto combina múltiplos vídeos em um único arquivo de vídeo. Ele util
 
 ## Dependências
 - moviepy
+- datetime
+- os
 
 ## Contribuição
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar pull requests.
